@@ -224,7 +224,7 @@ Chatbot: "You can mention an area you are working to improve, such as public spe
 - Takes more time to generate the final answer.
 - Too many questions may reduce user convenience.
 
-### 4. MISSING WORD PROMPTING (CLOZE PROMPTING)
+### 4. MISSING WORD PROMPTING
 
 **Definition:**
 
